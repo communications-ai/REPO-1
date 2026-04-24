@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustainability Curriculum Diagram</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 800 800" width="800" height="800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Orange ring mid-radius ~351 -->
+    <path id="arc-orange-top" d="M 49,400 A 351,351 0 0,1 751,400"/>
+    <path id="arc-orange-bot" d="M 49,400 A 351,351 0 0,0 751,400"/>
+    <!-- Peach ring mid-radius ~283 -->
+    <path id="arc-peach-top" d="M 117,400 A 283,283 0 0,1 683,400"/>
+    <path id="arc-peach-bot" d="M 117,400 A 283,283 0 0,0 683,400"/>
+  </defs>
+
+  <!-- ── Rings (outermost → innermost) ── -->
+  <circle cx="400" cy="400" r="395" fill="#F0A020"/>
+  <circle cx="400" cy="400" r="307" fill="#F8E3C8"/>
+  <circle cx="400" cy="400" r="260" fill="#FFFFFF"/>
+  <circle cx="400" cy="400" r="195" fill="#2E6347"/>
+  <circle cx="400" cy="400" r="130" fill="#CDD9C5"/>
+
+  <!-- ── Dividing cross lines ── -->
+  <line x1="400" y1="5"   x2="400" y2="795" stroke="#aaa" stroke-width="1.5"/>
+  <line x1="5"   y1="400" x2="795" y2="400" stroke="#aaa" stroke-width="1.5"/>
+
+  <!-- ── Orange ring curved text ── -->
+  <text font-family="Georgia,serif" font-size="26" font-style="italic" font-weight="bold" fill="white">
+    <textPath href="#arc-orange-top" startOffset="50%" text-anchor="middle">Sustainability In</textPath>
+  </text>
+  <text font-family="Georgia,serif" font-size="26" font-style="italic" font-weight="bold" fill="white">
+    <textPath href="#arc-orange-bot" startOffset="50%" text-anchor="middle">Action Challenge</textPath>
+  </text>
+
+  <!-- ── Peach ring curved text ── -->
+  <text font-family="Georgia,serif" font-size="20" font-style="italic" font-weight="bold" fill="#555">
+    <textPath href="#arc-peach-top" startOffset="50%" text-anchor="middle">Systems</textPath>
+  </text>
+  <text font-family="Georgia,serif" font-size="20" font-style="italic" font-weight="bold" fill="#555">
+    <textPath href="#arc-peach-bot" startOffset="50%" text-anchor="middle">Thinking</textPath>
+  </text>
+
+  <!-- ── White ring quadrant labels ── -->
+
+  <!-- Upper-left: People & Planet  (centre of ring-band at 135° → ~239,239) -->
+  <text font-family="Georgia,serif" font-size="16" font-style="italic" fill="#555"
+        text-anchor="middle" transform="translate(239,239) rotate(-45)">
+    <tspan x="0" dy="-10">People &amp;</tspan>
+    <tspan x="0" dy="22">Planet</tspan>
+  </text>
+
+  <!-- Upper-right: Earth Care  (45° → ~561,239) -->
+  <text font-family="Georgia,serif" font-size="16" font-style="italic" fill="#555"
+        text-anchor="middle" transform="translate(561,239) rotate(45)">
+    <tspan x="0" dy="-10">Earth</tspan>
+    <tspan x="0" dy="22">Care</tspan>
+  </text>
+
+  <!-- Lower-left: Energy & Innovation  (225° → ~239,561) -->
+  <text font-family="Georgia,serif" font-size="16" font-style="italic" fill="#555"
+        text-anchor="middle" transform="translate(239,561) rotate(45)">
+    <tspan x="0" dy="-10">Energy &amp;</tspan>
+    <tspan x="0" dy="22">Innovation</tspan>
+  </text>
+
+  <!-- Lower-right: Living Systems  (315° → ~561,561) -->
+  <text font-family="Georgia,serif" font-size="16" font-style="italic" fill="#555"
+        text-anchor="middle" transform="translate(561,561) rotate(-45)">
+    <tspan x="0" dy="-10">Living</tspan>
+    <tspan x="0" dy="22">Systems</tspan>
+  </text>
+
+  <!-- ── Dark green ring labels ── -->
+  <text x="400" y="228" font-family="Georgia,serif" font-size="21" font-style="italic"
+        font-weight="bold" text-anchor="middle" fill="white">Design</text>
+  <text x="400" y="577" font-family="Georgia,serif" font-size="21" font-style="italic"
+        font-weight="bold" text-anchor="middle" fill="white">Thinking</text>
+
+  <!-- ── Core Curriculum ── -->
+  <text x="400" y="393" font-family="Georgia,serif" font-size="22" font-style="italic"
+        font-weight="bold" text-anchor="middle" fill="#555">Core</text>
+  <text x="400" y="419" font-family="Georgia,serif" font-size="22" font-style="italic"
+        font-weight="bold" text-anchor="middle" fill="#555">Curriculum</text>
+</svg>
+</body>
+</html>
